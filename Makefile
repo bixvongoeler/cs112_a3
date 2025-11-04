@@ -38,12 +38,6 @@ run: server
 	@(echo "--- Build complete ---")
 	@(./server 9545)
 
-task-run: clean server
-	@(echo "*--------------* build complete *--------------*")
-	@(./server 9545)
-	@(echo "")
-	@(exec /opt/homebrew/bin/zsh && cd ~/tufts_dev/cs_112/cs112_a3)
-
 rebuild-cc: clean
 	@(echo "*--------* rebuilding compile_commands *-------*")
 	@(bear --output bin/compile_commands.json -- make server)
