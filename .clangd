@@ -1,0 +1,19 @@
+CompileFlags:
+    CompilationDatabase: bin/
+    Add:
+        - -xc
+
+Completion:
+    HeaderInsertion: Never
+
+Diagnostics:
+    UnusedIncludes: None
+
+InlayHints:
+    BlockEnd: false
+    Designators: true
+    Enabled: true
+    ParameterNames: true
+    DeducedTypes: true
+    DefaultArguments: true
+    TypeNameLimit: 48
